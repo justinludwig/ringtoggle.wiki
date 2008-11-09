@@ -1,4 +1,4 @@
-#summary About page for ringtoggle app.
+#summary About page for Ring Toggle app.
 #labels Phase-Deploy,Featured
 
 <wiki:toc />
@@ -20,7 +20,7 @@ You may configure other apps (such as Gmail) with a custom notification ring-ton
 
 ==Default Android Behavior=
 
-Note that when media (like music or videos) are not playing and a call is not in progress, you can use your android handset's Volume Up and Volume Down keys to adjust the ringer volume. If you adjust the ringer volume to zero with these keys, android automatically will turn on the vibrate ring-mode. If you adjust the ringer volume down still further, android automatically will turn off the vibrate ring-mode, and turn on the silent ring-mode (suppressing both audible ringer and vibration). This is the built-in behavior of android, and it's not necessary to install the Ring Toggle app to use this feature.
+Note that when media (like music or videos) are not playing and a call is not in progress, you can use your android handset's Volume Up and Volume Down keys to adjust the ringer volume. If you adjust the ringer volume to zero with these keys, android automatically will switch to the vibrate ring-mode. If you adjust the ringer volume down still further, android automatically will switch to the silent ring-mode (suppressing both audible ringer and vibration). This is the built-in behavior of android, and it's not necessary to install the Ring Toggle app to use this feature.
 
 
 =Version History=
