@@ -1,14 +1,12 @@
 #summary About page for ringtoggle app.
 #labels Phase-Deploy,Featured
 
-=About Ring Toggle=
-
 <wiki:toc />
 
 
-==Usage==
+=Usage=
 
-===Ring Toggle===
+==Ring Toggle==
 
 Ring Toggle allows you to quickly switch among audible-only, vibrate-only, and completely-silent ring-modes, without fiddling around any other android settings. Simply open the app and select a mode; the selected mode takes effect immediately:
 
@@ -16,23 +14,23 @@ Ring Toggle allows you to quickly switch among audible-only, vibrate-only, and c
   * Vibrate: Incoming calls and notifications do not sound a ring tone, but do trigger vibration.
   * Silent: Incoming calls and notifications do not sound a ring tone and do not trigger vibration.
 
-===Other Application's Settings===
+==Other Application's Settings==
 
 You may configure other apps (such as Gmail) with a custom notification ring-tone or vibration setting. If you configure the other app to sound an audible ring, it will ring only if Ring Toggle is set to Ringer; and if you set the other app to vibrate, it will vibrate only if Ring Toggle is set to Vibrate.
 
-===Default Android Behavior==
+==Default Android Behavior=
 
 Note that when media (like music or videos) are not playing and a call is not in progress, you can use your android handset's Volume Up and Volume Down keys to adjust the ringer volume. If you adjust the ringer volume to zero with these keys, android automatically will turn on the vibrate ring-mode. If you adjust the ringer volume down still further, android automatically will turn off the vibrate ring-mode, and turn on the silent ring-mode (suppressing both audible ringer and vibration). This is the built-in behavior of android, and it's not necessary to install the Ring Toggle app to use this feature.
 
 
-==Version History==
+=Version History=
 
-===Version 1.0.0===
+==Version 1.0.0==
 
 Initial release.
 
 
-==License==
+=License=
 
 Copyright (c) 2008 Justin Ludwig
 
