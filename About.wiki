@@ -1,6 +1,8 @@
 #summary About page for Ring Toggle app.
 #labels Phase-Deploy,Featured
 
+http://ringtoggle.googlecode.com/svn/trunk/res/drawable/icon.png
+
 <wiki:toc />
 
 
@@ -8,15 +10,16 @@
 
 ==Ring Toggle==
 
-Ring Toggle allows you to quickly switch among audible-only, vibrate-only, and completely-silent ring-modes, without fiddling around any other android settings. Simply open the app and select a mode; the selected mode takes effect immediately:
+Ring Toggle allows you to quickly switch among ring-and-vibrate, ring-only, vibrate-only, and completely-silent ring-modes, without fiddling around with any other android settings. Simply open the app and select a mode; the selected mode takes effect immediately:
 
-  * Ringer: Incoming calls and notifications sound a ring tone, but do not trigger vibration.
-  * Vibrate: Incoming calls and notifications do not sound a ring tone, but do trigger vibration.
-  * Silent: Incoming calls and notifications do not sound a ring tone and do not trigger vibration.
+  * *Ring & Vibrate*: Incoming calls and notifications do sound a ring tone and do trigger vibration.
+  * *Ring Only*: Incoming calls and notifications do sound a ring tone, but do not trigger vibration.
+  * *Vibrate Only*: Incoming calls and notifications do not sound a ring tone, but do trigger vibration.
+  * *Silent*: Incoming calls and notifications do not sound a ring tone and do not trigger vibration.
 
 ==Other Application's Settings==
 
-You may configure other apps (such as Gmail or Messaging) with a custom notification ring-tone or vibration setting. If you configure the other app to sound an audible ring, it will ring only if Ring Toggle is set to Ringer; and if you set the other app to vibrate, it will vibrate only if Ring Toggle is set to Vibrate.
+You may configure other apps (such as Gmail or Messaging) with a custom notification ring-tone or vibration setting. If you configure the other app to sound an audible ring, it will ring only if Ring Toggle is set to Ring & Vibrate or Ring Only; and if you set the other app to vibrate, it will vibrate only if Ring Toggle is set to Ring & Vibrate or Vibrate Only.
 
 ==Default Android Behavior=
 
@@ -24,6 +27,10 @@ Note that when media (like music or videos) are not playing and a call is not in
 
 
 =Version History=
+
+==Version 1.1.0==
+
+Added Ring & Vibrate option.
 
 ==Version 1.0.0==
 
