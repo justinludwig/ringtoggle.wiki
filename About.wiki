@@ -16,7 +16,7 @@ Ring Toggle allows you to quickly switch among audible-only, vibrate-only, and c
 
 ==Other Application's Settings==
 
-You may configure other apps (such as Gmail) with a custom notification ring-tone or vibration setting. If you configure the other app to sound an audible ring, it will ring only if Ring Toggle is set to Ringer; and if you set the other app to vibrate, it will vibrate only if Ring Toggle is set to Vibrate.
+You may configure other apps (such as Gmail or Messaging) with a custom notification ring-tone or vibration setting. If you configure the other app to sound an audible ring, it will ring only if Ring Toggle is set to Ringer; and if you set the other app to vibrate, it will vibrate only if Ring Toggle is set to Vibrate.
 
 ==Default Android Behavior=
 
