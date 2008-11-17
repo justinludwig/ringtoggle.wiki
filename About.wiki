@@ -1,4 +1,4 @@
-#summary About page for Ring Toggle app.
+#summary About page for the Ring Toggle app.
 #labels Phase-Deploy,Featured
 
 http://ringtoggle.googlecode.com/svn/trunk/res/drawable/icon.png
@@ -8,25 +8,14 @@ http://ringtoggle.googlecode.com/svn/trunk/res/drawable/icon.png
 
 =Usage=
 
-==Ring Toggle==
-
-Ring Toggle allows you to quickly switch among ring-and-vibrate, ring-only, vibrate-only, and completely-silent ring-modes, without fiddling around with any other android settings. Simply open the app and select a mode; the selected mode takes effect immediately:
-
-  * *Ring & Vibrate*: Incoming calls and notifications do sound a ring tone and do trigger vibration.
-  * *Ring Only*: Incoming calls and notifications do sound a ring tone, but do not trigger vibration.
-  * *Vibrate Only*: Incoming calls and notifications do not sound a ring tone, but do trigger vibration.
-  * *Silent*: Incoming calls and notifications do not sound a ring tone and do not trigger vibration.
-
-==Other Application's Settings==
-
-You may configure other apps (such as Gmail or Messaging) with a custom notification ring-tone or vibration setting. If you configure the other app to sound an audible ring, it will ring only if Ring Toggle is set to Ring & Vibrate or Ring Only; and if you set the other app to vibrate, it will vibrate only if Ring Toggle is set to Ring & Vibrate or Vibrate Only.
-
-==Default Android Behavior=
-
-Note that when media (like music or videos) are not playing and a call is not in progress, you can use your android handset's Volume Up and Volume Down keys to adjust the ringer volume. If you adjust the ringer volume to zero with these keys, android automatically will switch to the vibrate ring-mode. If you adjust the ringer volume down still further, android automatically will switch to the silent ring-mode (suppressing both audible ringer and vibration). This is the built-in behavior of android, and it's not necessary to install the Ring Toggle app to use this feature.
+Ring Toggle allows you to switch quickly among different ring modes, without fiddling around with any other android settings. See the [Help] page for more info.
 
 
 =Version History=
+
+==Version 1.2.0==
+
+Close on selection, added help screen.
 
 ==Version 1.1.0==
 
