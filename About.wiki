@@ -13,6 +13,10 @@ Ring Toggle allows you to switch quickly among different ring modes, without fid
 
 =Version History=
 
+==Version 1.2.1==
+
+Re-packaged for android-market update. Fixed crash-on-rotation bug. Replaced icon with less-unsightly version.
+
 ==Version 1.2.0==
 
 Close on selection, added help screen.
@@ -28,7 +32,7 @@ Initial release.
 
 =License=
 
-Copyright (c) 2008 Justin Ludwig
+Copyright (c) 2008-2011 Justin Ludwig
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
