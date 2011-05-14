@@ -13,6 +13,10 @@ Ring Toggle allows you to switch quickly among different ring modes, without fid
 
 =Version History=
 
+==Version 1.2.2==
+
+Added Italian translation from Michael Lepori.
+
 ==Version 1.2.1==
 
 Re-packaged for android-market update. Fixed crash-on-rotation bug. Replaced icon with less-unsightly version.
@@ -28,6 +32,11 @@ Added Ring & Vibrate option.
 ==Version 1.0.0==
 
 Initial release.
+
+
+=Translations=
+
+Italian translation by Michael Lepori
 
 
 =License=
