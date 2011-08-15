@@ -13,6 +13,10 @@ Ring Toggle allows you to switch quickly among different ring modes, without fid
 
 =Version History=
 
+==Version 1.2.3==
+
+Added support for Volume Locker, Ring Guard, etc. Also added higher-resolution launcher icons.
+
 ==Version 1.2.2==
 
 Added Italian translation from Michael Lepori.
